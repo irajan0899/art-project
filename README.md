@@ -1,4 +1,4 @@
-# Harpreet Kaur — Artist Portfolio & Online Art Gallery
+# Artist Portfolio & Online Art Gallery
 
 Professional artist portfolio, contemporary online art gallery, and independent CMS built with **React.js (Vite)** and **Node.js (Express + MongoDB)**.
 
